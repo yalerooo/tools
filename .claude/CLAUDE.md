@@ -77,6 +77,7 @@ Orden actual de secciones (de arriba a abajo) y su `group-title`:
 10. **CINE Y SERIES** (`group-title="Cine y Series"`) — M+ Acción/Comedia/Terror/…, Calle 13, SYFY, AXN Movies, SkyShowtime, HBO Max Avances
 11. **INFANTIL** (`group-title="Infantil"`) — Boing, Baby TV, Disney Junior
 12. **INTERNACIONAL - <PAÍS>** (`group-title="Internacional - <País>"`, una sección por país: Turquía, USA, Reino Unido, Portugal, Países Bajos, Polonia, Francia, Rusia, Ucrania, Alemania y Austria, Bielorrusia, Israel) — nombres con sufijo de país (`Bein Sports 1 TR`) sin resolución
+13. **TRIBUNA (tribuna.lol)** (`group-title="Tribuna"`) — streams HLS `https://files.tribuna.lol/<id>/index.m3u8` (no Acestream, misma URL en list1 y list2). Se genera con `update-tribuna.ps1` (`-OnlyLive` para solo los activos, `-DryRun` para probar); no editar a mano, el script reemplaza toda la sección al final del fichero. Solo emiten cerca de su evento, el resto da 404.
 
 La lista se regeneró entera el 2026-12-12 desde `10.12. 2026 vlc.m3u`: se descartaron los
 2 enlaces `AYUDANOS` (no son canales); los `*`/`**` del nombre original se convirtieron

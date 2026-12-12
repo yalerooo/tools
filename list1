@@ -906,3 +906,144 @@ http://127.0.0.1:6878/ace/getstream?id=df6a549d5defc547f34eb52c114ff08d8332fe13
 #EXTINF:-1 tvg-logo="" group-title="Internacional - Israel" tvg-id="Sport 5+ HD IL",Sport 5+ HD IL
 http://127.0.0.1:6878/ace/getstream?id=020dd0e3c99c04b9ec60ffcb9fb83ad1849b35eb
 
+############################################################
+# TRIBUNA (tribuna.lol)
+############################################################
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Baloncesto
+https://files.tribuna.lol/baloncesto/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Baloncesto2
+https://files.tribuna.lol/baloncesto2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",DAZN 1
+https://files.tribuna.lol/dazn-1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",DAZN 1 M
+https://files.tribuna.lol/dazn1m/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",DAZN 2
+https://files.tribuna.lol/dazn-2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",DAZN 25
+https://files.tribuna.lol/dazn-25/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",DAZN 25 alt 2
+https://files.tribuna.lol/dazn-25-2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",DAZN 2 M
+https://files.tribuna.lol/dazn2m/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",DAZN 50
+https://files.tribuna.lol/dazn-50/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",DAZN 50 alt 2
+https://files.tribuna.lol/dazn-50-2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Dazn F1
+https://files.tribuna.lol/dazn-f1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Daznf1m
+https://files.tribuna.lol/daznf1m/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Dazn Primera
+https://files.tribuna.lol/dazn-primera/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Dazn Rally
+https://files.tribuna.lol/dazn-rally/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Dazn Redbull
+https://files.tribuna.lol/dazn-redbull/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Dazn Unbeaten
+https://files.tribuna.lol/dazn-unbeaten/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Eurosport 1
+https://files.tribuna.lol/eurosport1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Eurosport 2
+https://files.tribuna.lol/eurosport2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Hypermotion
+https://files.tribuna.lol/hypermotion/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Hypermotion 2
+https://files.tribuna.lol/hypermotion-2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",DAZN F1 (iptv)
+https://files.tribuna.lol/iptv-a1-2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",LA1
+https://files.tribuna.lol/la1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Deportes
+https://files.tribuna.lol/mdeportes/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Deportes 2
+https://files.tribuna.lol/mdeportes2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Deportes 3
+https://files.tribuna.lol/mdeportes3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions
+https://files.tribuna.lol/movistar-champions/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 10
+https://files.tribuna.lol/movistar-champions-10/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 11
+https://files.tribuna.lol/movistar-champions-11/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 12
+https://files.tribuna.lol/movistar-champions-12/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 13
+https://files.tribuna.lol/movistar-champions-13/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 14
+https://files.tribuna.lol/movistar-champions-14/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 15
+https://files.tribuna.lol/movistar-champions-15/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 16
+https://files.tribuna.lol/movistar-champions-16/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 17
+https://files.tribuna.lol/movistar-champions-17/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 18
+https://files.tribuna.lol/movistar-champions-18/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 19
+https://files.tribuna.lol/movistar-champions-19/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 2
+https://files.tribuna.lol/movistar-champions-2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 3
+https://files.tribuna.lol/movistar-champions-3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Champions 9
+https://files.tribuna.lol/movistar-champions-9/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Liga
+https://files.tribuna.lol/movistar-liga/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Liga 2
+https://files.tribuna.lol/movistar-liga-2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Liga 3
+https://files.tribuna.lol/movistar-liga-3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Liga 4
+https://files.tribuna.lol/movistar-liga-4/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",Movistar Plus+
+https://files.tribuna.lol/mplus/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Vamos
+https://files.tribuna.lol/vamos/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tribuna.lol/tribuna-logo.png" group-title="Tribuna" tvg-id="",M+ Vamos 2
+https://files.tribuna.lol/vamos2/index.m3u8
