@@ -75,13 +75,13 @@ Orden actual de secciones (de arriba a abajo) y su `group-title`:
 8. **EUROSPORT** (`group-title="Eurosport"`)
 9. **CANALES GENERALES** (`group-title="General"`) — TV generalista: Antena 3, La Sexta, La1, M+ 0, Movistar Plus+, Neox, Nova, MTV
 10. **CINE Y SERIES** (`group-title="Cine y Series"`) — M+ Acción/Comedia/Terror/…, Calle 13, SYFY, AXN Movies, SkyShowtime, HBO Max Avances
-11. **INFANTIL** (`group-title="Infantil"`) — Boing, Baby TV, Disney Junior
-12. **INTERNACIONAL - <PAÍS>** (`group-title="Internacional - <País>"`, una sección por país: Turquía, USA, Reino Unido, Portugal, Países Bajos, Polonia, Francia, Rusia, Ucrania, Alemania y Austria, Bielorrusia, Israel) — nombres con sufijo de país (`Bein Sports 1 TR`) sin resolución
-13. **TRIBUNA (tribuna.lol)** (`group-title="Tribuna"`) — streams HLS `https://files.tribuna.lol/<id>/index.m3u8` (no Acestream, misma URL en list1 y list2). Se genera con `update-tribuna.ps1` (`-OnlyLive` para solo los activos, `-DryRun` para probar); no editar a mano, el script reemplaza toda la sección al final del fichero. Solo emiten cerca de su evento, el resto da 404.
+11. **INFANTIL** (`group-title="Infantil"`) — Boing, Baby TV, Disney Junior (solo España)
+12. **TRIBUNA (tribuna.lol)** (`group-title="Tribuna"`) — streams HLS `https://files.tribuna.lol/<id>/index.m3u8` (no Acestream, misma URL en list1 y list2). Se genera con `update-tribuna.ps1` (`-OnlyLive` para solo los activos, `-DryRun` para probar); no editar a mano, el script reemplaza toda la sección al final del fichero. Los logos salen de `Get-Logo` en el script (reutiliza los de los canales equivalentes). Solo emiten cerca de su evento, el resto da 404.
 
 La lista se regeneró entera el 2026-12-12 desde `10.12. 2026 vlc.m3u`: se descartaron los
 2 enlaces `AYUDANOS` (no son canales); los `*`/`**` del nombre original se convirtieron
 en numeración `alt`; los canales `V4 ...` se fusionaron como `alt` de su canal equivalente;
+se eliminaron los canales de otros países (Internacional - <País>, BeIN Turquía, Disney Jr TR/UK) por petición del usuario: la lista es solo España;
 se quitaron los parámetros extra de las URLs (`hlc`, `transcode_*`...) dejando solo `?id=`
 (los 4 enlaces `manifest.m3u8` conservan ese endpoint).
 
@@ -149,7 +149,7 @@ puntual sobre él en vez de leerlo entero.
 
 Wikimedia cambió su política de miniaturas: las URLs `/thumb/.../<ancho>px-archivo.png`
 **solo aceptan estos anchos**: 20, 40, 60, 120, 250, 330, 500, 960, 1280, 1920, 3840.
-Cualquier otro ancho (1200px, 2048px, 2560px, "langes-1100px", etc.) da error 400.
+Cualquier otro ancho (1200px, 2048px, 2560px, "langes-1100px", etc.) da error 400 (ya corregidos a 1280px en las listas).
 Si un logo de Wikimedia deja de cargar, lo primero a comprobar es el ancho del
 nombre de archivo — cambiarlo a uno de la lista de arriba suele arreglarlo sin
 necesidad de buscar una imagen nueva.
@@ -209,11 +209,11 @@ cambia la URL. Nombre de archivo → uso:
 | `m-plus-0.png` | M+ 0 |
 | `m-accion.png`, `m-comedia.png`, `m-originales.png`, `m-documentales.png`, `m-drama.png`, `m-hits.png`, `m-indie.png` | M+ Accion, Comedia, Originales, Documentales, Drama, Hits, Indie |
 | `calle-13.png`, `axn-movies.png`, `skyshowtime.png`, `hbo-max.png`, `syfy.png` | Calle 13, AXN Movies, SkyShowtime 1, HBO Max Avances, SYFY |
-| `boing.png`, `baby-tv.png`, `disney-junior.png` | BOING, BABY TV, Disney Junior (también Disney Jr TR / Disney Junior UK) |
+| `boing.png`, `baby-tv.png`, `disney-junior.png` | BOING, BABY TV, Disney Junior  |
 | `sky-sport-golf.png` | Sky Sport Golf |
 
 **Sin logo todavía** (`tvg-logo=""`): M+ Terror, M+ Western, M+ Romance, M+ Cine Español (no hay logo en Wikimedia),
-y casi todos los canales `Internacional - <País>` (salvo Bein/ESPN/Fox/Eurosport/DAZN, que reutilizan el logo de su marca). Los demás canales se resolvieron.
+y los canales Sky Sport Golf/MotoGP (solo tienen el que viene en el M3U). Los demás canales se resolvieron.
 FOX SPORTS 2 reutiliza el logo de FOX SPORTS (el suyo no cargaba).
 
 Si el usuario pasa un logo nuevo para un canal: 1) comprobar que la URL carga
