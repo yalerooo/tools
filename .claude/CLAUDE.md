@@ -74,6 +74,7 @@ Orden actual de secciones (de arriba a abajo) y su `group-title`:
 7. **DEPORTES** (`group-title="Deportes"`) — subgrupos `MOVISTAR PLUS+`, `OTROS` e `INTERNACIONAL`
 8. **EUROSPORT** (`group-title="Eurosport"`)
 9. **CANALES GENERALES** (`group-title="General"`) — solo TV generalista española: À Punt, Antena 3, Aragón TV, Canal Cocina, Cuatro, Discovery, La Sexta, La1, La2, Movistar Plus+, Telecinco
+10. **TRIBUNA (tribuna.lol)** (`group-title="Tribuna"`) — streams HLS `https://files.tribuna.lol/<id>/index.m3u8` (no Acestream, misma URL en list1 y list2). Se genera con `update-tribuna.ps1` (`-OnlyLive` para solo los activos, `-DryRun` para probar); no editar a mano, el script reemplaza toda la sección al final del fichero. Solo emiten cerca de su evento, el resto da 404.
 
 **Regla de coherencia de grupos:** `group-title` agrupa por temática real, no por dónde
 pegó el usuario el enlace. En concreto:
