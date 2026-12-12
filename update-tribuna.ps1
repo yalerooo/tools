@@ -6,8 +6,7 @@
     .\update-tribuna.ps1 -OnlyLive    # solo las que responden ahora mismo (HTTP 200)
     .\update-tribuna.ps1 -DryRun      # muestra el resultado sin escribir los ficheros
 
-  - Lee https://tribuna.lol/api/programming/home y /api/iptv/channels para sacar los ids.
-  - Conserva los ids que ya estaban en la seccion (no se pierden si la API deja de listarlos).
+  - Lee la tabla de canales del bundle JS de tribuna.lol (id de guia -> id de stream real) y /api/iptv/channels.
   - Cada senal: https://files.tribuna.lol/<id>/index.m3u8 (igual en list1 y list2).
   - Las senales solo emiten cerca de su evento; el resto devuelve 404 hasta entonces.
 #>
@@ -33,32 +32,51 @@ function Get-Json($path) {
   catch { Write-Warning "No se pudo leer $path : $($_.Exception.Message)"; $null }
 }
 
-function Get-Pretty($id) {
-  switch -Regex ($id) {
-    '^mplus$'                  { return 'Movistar Plus+' }
-    '^vamos(\d*)$'             { return ('M+ Vamos ' + $Matches[1]).Trim() }
-    '^movistar-liga(?:-(\d+))?$'      { return ('M+ Liga ' + $Matches[1]).Trim() }
-    '^movistar-champions(?:-(\d+))?$' { return ('M+ Champions ' + $Matches[1]).Trim() }
-    '^hypermotion(?:-(\d+))?$' { return ('Hypermotion ' + $Matches[1]).Trim() }
-    '^mdeportes(\d*)$'         { return ('M+ Deportes ' + $Matches[1]).Trim() }
-    '^dazn-?(\d+)(?:-(\d+))?$' { $n = "DAZN $($Matches[1])"; if ($Matches[2]) { $n += " alt $($Matches[2])" }; return $n }
-    '^dazn[12]m$'              { return 'DAZN ' + $id.Substring(4,1) + ' M' }
-    '^eurosport(\d)$'          { return 'Eurosport ' + $Matches[1] }
-    '^la1$'                    { return 'LA1' }
-    '^iptv-a1-2$'              { return 'DAZN F1 (iptv)' }
-    default {
-      $t = ($id -replace '[-_]+', ' ')
-      return (Get-Culture).TextInfo.ToTitleCase($t)
-    }
+function Get-Text($url) { (Invoke-WebRequest -Uri $url -UserAgent 'Mozilla/5.0' -TimeoutSec 60 -UseBasicParsing).Content }
+
+# --- 1. Leer la tabla de canales de la propia web ------------------------------
+# El id de la guia (p.ej. movistar-liga-3) NO es el id del stream (mliga3): la
+# relacion esta en el bundle JS de la web: {id:'..',name:'..',...,sourceUrl:$('<streamId>')}
+$indexHtml = Get-Text $base
+$bundlePath = [regex]::Match($indexHtml, '/assets/index-[^"''s]+.js').Value
+if (-not $bundlePath) { throw 'No se encontro el bundle JS de tribuna.lol.' }
+$bundle = Get-Text ($base + $bundlePath)
+$rx = '\{id:`([^`]+)`,name:`([^`]+)`[^{}]*?sourceUrl:\$\(`([^`]+)`\)'
+$table = [System.Collections.Generic.List[object]]::new()
+foreach ($m in [regex]::Matches($bundle, $rx)) {
+  $nm = $m.Groups[2].Value
+  if ($nm.Contains([string][char]0x00C3)) { $nm = [Text.Encoding]::UTF8.GetString([Text.Encoding]::GetEncoding(28591).GetBytes($nm)) }
+  $table.Add([pscustomobject]@{ GuideId = $m.Groups[1].Value; Name = $nm; StreamId = $m.Groups[3].Value })
+}
+# Canales IPTV extra que anuncia la API (el id del stream es el propio id)
+$iptv = Get-Json '/api/iptv/channels'
+if ($iptv) {
+  foreach ($c in @($iptv.channels)) {
+    if (-not ($table | Where-Object StreamId -eq $c.id)) { $table.Add([pscustomobject]@{ GuideId = $c.id; Name = $c.name; StreamId = $c.id }) }
   }
 }
+if ($table.Count -eq 0) { throw 'No se pudo leer la tabla de canales (cambio el bundle de la web?).' }
+
+# --- 2. Probar cuales responden ---------------------------------------------
+$entries = foreach ($t in $table) {
+  $url = "$files/$($t.StreamId)/index.m3u8"
+  try {
+    $r = Invoke-WebRequest -Uri $url -Method Head -UserAgent 'Mozilla/5.0' -TimeoutSec 15 -UseBasicParsing
+    $isLive = ($r.StatusCode -eq 200)
+  } catch { $isLive = $false }
+  [pscustomobject]@{ Id = $t.StreamId; Url = $url; Live = $isLive; Name = $t.Name }
+}
+$live = @($entries | Where-Object Live).Count
+Write-Host "Senales: $(@($entries).Count) | activas ahora: $live"
+$entries | ForEach-Object { '{0,-6} {1,-22} {2}' -f $(if ($_.Live) { 'LIVE' } else { '-' }), $_.Id, $_.Name } | Write-Host
+if ($OnlyLive) { $entries = @($entries | Where-Object Live) }
 
 # Logos por senal: se reutilizan los de los canales equivalentes de la lista (mismo patron que el resto).
 $logos = @{
-  'DAZN Baloncesto 1' = 'https://www.orange.es/on/demandware.static/-/Sites-orange-Library/default/dwdb7a49e4/Dazn/LOGO_DAZN-BALONCESTO-BLANCO-GENERAL_DEF.png'
   'Dazn 1' = 'https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg'
   'DAZN F1' = 'https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png'
   'DAZN Liga' = 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png'
+  'Dazn MotoGP' = 'https://www.motociclismo.es/uploads/s1/13/79/68/14/motogp-logo-white.jpeg'
   'Eurosport' = 'https://s3-eu-west-1.amazonaws.com/tpd/logos/4d453e6300006400050e83f7/0x0.png'
   'HYPERMOTION' = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png'
   'LA1' = 'https://upload.wikimedia.org/wikipedia/commons/1/1b/Logo_La_1.svg'
@@ -77,63 +95,33 @@ $logos = @{
   'M. Liga 4' = 'https://r2.thesportsdb.com/images/media/channel/logo/swyxcc1764701305.png'
   'Movistar Plus+' = 'https://play-lh.googleusercontent.com/X2Y3Zu_OCCzfHTXFXYnY6DMbYvnInOEyVpyNKuhNojeXGrvmvi7jnX4Cj0N_lzB0MH8psLga2p7bN8he4GrwlQ'
   '#VAMOS' = 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Vamos_por_Movistar_Plus%2B_2023_Logo.svg/1280px-Vamos_por_Movistar_Plus%2B_2023_Logo.svg.png'
+  'M+ Baloncesto 2' = 'https://pbs.twimg.com/profile_images/1483727762904989698/VkwAG6mm_400x400.png'
+  'RALLY TV' = 'https://raw.githubusercontent.com/yalerooo/tools/main/logos/rally-tv.jpg'
+  'Primera Federacion' = 'https://raw.githubusercontent.com/yalerooo/tools/main/logos/primera-federacion.png'
 }
 function Get-Logo($name) {
   switch -Regex ($name) {
-    '^M\+ Champions(?: (\d+))?$' { $k = if ($Matches[1]) { [int]$Matches[1] } else { 1 }
-                                    if ($k -eq 1) { return $logos['CAMPEONES'] }
-                                    if ($k -le 8) { return $logos["CAMPEONES $k"] }
-                                    return $logos['CAMPEONES'] }
-    '^M\+ Liga(?: (\d+))?$'       { if ($Matches[1] -and $logos.ContainsKey("M. Liga $($Matches[1])")) { return $logos["M. Liga $($Matches[1])"] }; return $logos['M. Liga'] }
-    '^M\+ Deportes'               { return $logos['Deportes 1'] }
-    '^M\+ Vamos'                  { return $logos['#VAMOS'] }
-    '^Movistar Plus\+$'           { return $logos['Movistar Plus+'] }
-    '^Hypermotion'                { return $logos['HYPERMOTION'] }
-    '^Eurosport'                  { return $logos['Eurosport'] }
-    '^LA1$'                       { return $logos['LA1'] }
-    '^Baloncesto'                 { return $logos['DAZN Baloncesto 1'] }
-    'f1'                          { return $logos['DAZN F1'] }
-    '^Dazn Primera'               { return $logos['DAZN Liga'] }
-    '^DAZN'                       { return $logos['Dazn 1'] }
-    default                       { return $logo }
+    '^M Champions(?: (\d+))?$' { $k = if ($Matches[1]) { [int]$Matches[1] } else { 1 }
+                                 if ($k -ge 2 -and $k -le 8) { return $logos["CAMPEONES $k"] }
+                                 return $logos['CAMPEONES'] }
+    '^M Liga(?: (\d+))?$'      { if ($Matches[1] -and $logos.ContainsKey("M. Liga $($Matches[1])")) { return $logos["M. Liga $($Matches[1])"] }; return $logos['M. Liga'] }
+    '^Movistar Liga$'          { return $logos['M. Liga'] }
+    '^DAZN Liga'               { return $logos['DAZN Liga'] }
+    '^DAZN MotoGP$'            { return $logos['Dazn MotoGP'] }
+    'f1'                       { return $logos['DAZN F1'] }
+    '^Rally TV$'               { return $logos['RALLY TV'] }
+    '^Primera Federaci'        { return $logos['Primera Federacion'] }
+    '^M\+ Deportes'            { return $logos['Deportes 1'] }
+    '^M\+ Baloncesto'          { return $logos['M+ Baloncesto 2'] }
+    '^(M\+ )?Vamos'            { return $logos['#VAMOS'] }
+    '^Mplus$'                  { return $logos['Movistar Plus+'] }
+    '^HyperMotion'             { return $logos['HYPERMOTION'] }
+    '^Eurosport'               { return $logos['Eurosport'] }
+    '^La 1$'                   { return $logos['LA1'] }
+    '^(DAZN \d|Red Bull TV|Unbeaten)' { return $logos['Dazn 1'] }
+    default                    { return $logo }
   }
 }
-
-# --- 1. Recoger ids ----------------------------------------------------------
-$ids = [System.Collections.Generic.List[string]]::new()
-function Add-Id($v) { if ($v -and -not $ids.Contains($v)) { $ids.Add($v) } }
-
-$homeData = Get-Json '/api/programming/home'
-if ($homeData) {
-  foreach ($f in $homeData.fixtures) {
-    foreach ($s in @($f.signalIds))          { Add-Id $s }
-    foreach ($s in @($f.candidateSignalIds)) { Add-Id $s }
-  }
-  foreach ($s in @($homeData.hiddenSignalIds)) { Add-Id $s }
-}
-$iptv = Get-Json '/api/iptv/channels'
-if ($iptv) { foreach ($c in @($iptv.channels)) { Add-Id $c.id } }
-
-# Conservar los que ya estaban en la lista
-$list1 = $lists[0]
-$raw = [IO.File]::ReadAllText($list1, [Text.UTF8Encoding]::new($false))
-foreach ($m in [regex]::Matches($raw, [regex]::Escape($files) + '/([^/\s]+)/index\.m3u8')) { Add-Id $m.Groups[1].Value }
-
-if ($ids.Count -eq 0) { throw 'No se encontro ninguna senal.' }
-
-# --- 2. Probar cuales responden ---------------------------------------------
-$entries = foreach ($id in ($ids | Sort-Object)) {
-  $url = "$files/$id/index.m3u8"
-  try {
-    $r = Invoke-WebRequest -Uri $url -Method Head -UserAgent 'Mozilla/5.0' -TimeoutSec 15 -UseBasicParsing
-    $live = ($r.StatusCode -eq 200)
-  } catch { $live = $false }
-  [pscustomobject]@{ Id = $id; Url = $url; Live = $live; Name = Get-Pretty $id }
-}
-$live = @($entries | Where-Object Live).Count
-Write-Host "Senales: $($entries.Count) | activas ahora: $live"
-$entries | ForEach-Object { '{0,-6} {1,-26} {2}' -f ($(if ($_.Live) { 'LIVE' } else { '-' })), $_.Id, $_.Name } | Write-Host
-if ($OnlyLive) { $entries = @($entries | Where-Object Live) }
 
 # --- 3. Construir seccion -----------------------------------------------------
 $sb = [System.Text.StringBuilder]::new()
