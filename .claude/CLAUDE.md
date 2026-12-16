@@ -111,6 +111,10 @@ temática, no por el orden en que el usuario lo pega en el chat.
 
 Cuando el usuario pida cambios en este chat:
 
+- **"Actualiza los canales" / "saca los canales nuevos"** (sin pegar enlaces) →
+  usar el código MyLinkPaste con `update-mylinkpaste.ps1` (ver sección
+  "Fuente principal de canales" más abajo).
+
 - **"Borra todos los de X y añade estos nuevos"** → eliminar TODOS los canales
   existentes de esa categoría/canal (en ambas listas) y añadir los nuevos en su
   lugar, renumerando el "alt" desde 1 para los que queden.
@@ -131,6 +135,41 @@ Cuando el usuario pida cambios en este chat:
   variante simplemente desaparece — no preguntar, no inventar un enlace de relleno.
 - Si un enlace que pega el usuario no trae la resolución indicada en el nombre,
   asumir siempre **1080p** — no preguntar.
+
+## Fuente principal de canales: código MyLinkPaste (LinkNova)
+
+**Para actualizar los canales Acestream, usar siempre esta fuente primero**: es una
+lista mantenida (por TOKYOGHOULL) que se actualiza sola, así que el mismo código
+siempre devuelve los enlaces vigentes.
+
+- Código: `681fc74c1833d17ffd9a9c59` (es el que usa la app LinkNova, lector de
+  códigos MyLinkPaste: https://github.com/LinkNovaApp/linknova-releases).
+- Se ejecuta con `update-mylinkpaste.ps1`:
+  - `.\update-mylinkpaste.ps1 -DryRun` → muestra qué enlaces faltan sin tocar nada.
+  - `.\update-mylinkpaste.ps1` → los añade a `list1` y `list2`.
+  - `.\update-mylinkpaste.ps1 -Code <otro>` → si el usuario pasa otro código.
+- El script solo **añade** ids que aún no están, como `alt` del canal equivalente
+  (copia logo, grupo y `tvg-id` del último enlace de ese canal y sigue la numeración).
+  No borra nada. Si el usuario pide reemplazar ("borra los de X y pon los del código"),
+  borrar primero a mano esos canales y luego ejecutar el script.
+- Si un nombre del código no existe en la lista, el script avisa (`Canal nuevo…`) y no
+  lo añade: colocarlo a mano en su sección según las reglas de este documento, y si
+  es un nombre recurrente, añadir su equivalencia en la tabla `$names` del script.
+
+Cómo funciona por dentro (por si el script deja de funcionar):
+
+- El servidor por defecto de LinkNova sirve el código como JSON público, sin
+  autenticación: `https://test.bytokyo.dpdns.org/{codigo}` (o `/?code={codigo}`).
+  Se pide con `curl` (Python `urllib` recibe 403).
+- Formato: array de `{name, url}`; las categorías llevan `"type": "category"` y
+  `"ref": "<otro código>"` → se resuelven recursivamente (hoy son 10 listas, ~75 enlaces).
+- Los `url` vienen como `acestream://<id>`. Los nombres traen `*` / `**` al final
+  (servidor 1 / 2, se quitan y pasan a `alt`) y nombres distintos a los de la lista:
+  `M+ LaLiga` → `M. Liga`, `M+ Liga de Campeones` → `CAMPEONES`, `DAZN 1` → `Dazn 1`,
+  `DAZN LaLiga` → `DAZN Liga`, `DAZN Baloncesto` → `DAZN Baloncesto 1`,
+  `Eurosport 1` → `Eurosport`, `M+ Deportes` → `Deportes 1`, `M+ Vamos` → `#VAMOS`,
+  `Esport3` → `ESPORTS 3`, `Real Madrid TV` → `REAL MADRID TV`, `Teledeporte` → `TELEDEPORTE`.
+- Las entradas "AYÚDANOS · TELEGRAM/TWITTER" y "Mantenida por…" no son Acestream: se ignoran.
 
 ## spain1.xml
 
@@ -163,8 +202,8 @@ cambia la URL. Nombre de archivo → uso:
 |---|---|
 | `campeones-1.png` | CAMPEONES (Champions League 1) |
 | `campeones-2.png` a `campeones-6.png` | CAMPEONES 2, 3, 4, 5, 6 |
-| `campeones-7-unused.png` / `campeones-8-unused.png` | CAMPEONES 7 / CAMPEONES 8 (enlazados vía `raw.githubusercontent.com/yalerooo/tools/main/logos/campeones-7-unused.png`, no renombrar) |
-| `campeones-9-unused.png` a `campeones-13-unused.png` | de repuesto, sin asignar — para cuando se añadan Campeones 9+ |
+| `campeones-7-unused.png` / `campeones-8-unused.png` / `campeones-9-unused.png` | CAMPEONES 7 / CAMPEONES 8 / CAMPEONES 9 (enlazados vía `raw.githubusercontent.com/yalerooo/tools/main/logos/campeones-N-unused.png`, no renombrar) |
+| `campeones-10-unused.png` a `campeones-13-unused.png` | de repuesto, sin asignar — para cuando se añadan Campeones 10+ |
 | `vamos.png` | #VAMOS, #VAMOS 2, #VAMOS 3 |
 | `deportes-1.png` | Deportes (1) y TELEDEPORTE |
 | `deportes-2.png` a `deportes-8.png` | Deportes 2 a Deportes 8 |
@@ -190,7 +229,7 @@ cambia la URL. Nombre de archivo → uso:
 | `dazn-motogp.jpg` | Dazn MotoGP |
 | `dazn-liga-1.png` a `dazn-liga-4.png` | DAZN Liga 1, 2, 3, 4 |
 | `dazn-liga-5.png` | DAZN Liga 5 (logo genérico DAZN LaLiga, sin logo propio asignado) |
-| `m-liga-1.png` a `m-liga-5.png` | M. Liga 1, 2, 3, 4, 5 |
+| `m-liga-1.png` a `m-liga-5.png` | M. Liga 1, 2, 3, 4, 5 (M. Liga Bar reutiliza el logo de M. Liga 1) |
 | `hypermotion.png` | HYPERMOTION, HYPERMOTION 2, HYPERMOTION 3 |
 | `motors-tv.png` | MOTORS TV |
 | `eurosport.png` | Eurosport 1080p/720p, Eurosport 2 1080p/720p |
