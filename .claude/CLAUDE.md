@@ -65,7 +65,7 @@ una línea en blanco para que sea fácil de leer de un vistazo.
 
 Orden actual de secciones (de arriba a abajo) y su `group-title`:
 
-1. **LALIGA - PRIMERA DIVISION** (`group-title="Liga"`) — subgrupos `DAZN`, `MOVISTAR PLUS+` y `RFEF (FEDERACIÓN)`
+1. **LALIGA - PRIMERA DIVISION** (`group-title="Liga"`) — subgrupos `DAZN`, `MOVISTAR PLUS+`, `SKY SPORTS` y `RFEF (FEDERACIÓN)`
 2. **LALIGA HYPERMOTION - SEGUNDA DIVISION** (`group-title="LaLiga Hypermotion"`)
 3. **UEFA CHAMPIONS LEAGUE** (`group-title="Champions"`)
 4. **BALONCESTO** (`group-title="Baloncesto"`) — subgrupos `DAZN`, `MOVISTAR PLUS+`, `NBA`
@@ -251,7 +251,7 @@ cambia la URL. Nombre de archivo → uso:
 | `boing.png`, `baby-tv.png`, `disney-junior.png` | BOING, BABY TV, Disney Junior  |
 | `sky-sport-golf.png` | Sky Sport Golf |
 
-**Sin logo todavía** (`tvg-logo=""`): M+ Terror, M+ Western, M+ Romance, M+ Cine Español (no hay logo en Wikimedia),
+**Sin logo todavía** (`tvg-logo=""`): SKY Sports LaLiga, M+ Terror, M+ Western, M+ Romance, M+ Cine Español (no hay logo en Wikimedia),
 y los canales Sky Sport Golf/MotoGP (solo tienen el que viene en el M3U). Los demás canales se resolvieron.
 FOX SPORTS 2 reutiliza el logo de FOX SPORTS (el suyo no cargaba).
 
