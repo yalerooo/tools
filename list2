@@ -21,21 +21,37 @@ http://192.168.68.110:6878/ace/getstream?id=0080e1c0dace8dac0567f0e0bbc62ff54d85
 http://192.168.68.110:6878/ace/getstream?id=7caded8e339118a602730f38becd4c9ec8dc07d5
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA.es",DAZN Liga 1080p alt 8
 http://192.168.68.110:6878/ace/getstream?id=6718492345fd1a00a616d1ad5e34fd870ce71a92
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA.es",DAZN Liga 1080p alt 9
+http://192.168.68.110:6878/ace/getstream?id=3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA.es",DAZN Liga 1080p alt 10
+http://192.168.68.110:6878/ace/getstream?id=3b3634a62aefad855c4ef988797430e11792e551
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA.es",DAZN Liga 720p
 http://192.168.68.110:6878/ace/getstream?id=5d19715e288709e65259d88cedc868acd841544c
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA.es",DAZN Liga 720p alt 2
 http://192.168.68.110:6878/ace/getstream?id=3430abed3bf9ecfb9e7414d16f60861a2baad047
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA.es",DAZN Liga 720p alt 3
 http://192.168.68.110:6878/ace/getstream?id=5fc8ed2e8055f14f5f8d80eaf970f8018d8c2fac
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA.es",DAZN Liga 720p alt 4
+http://192.168.68.110:6878/ace/getstream?id=645dc3b0e135e5e0a354d81f7f6faaf32561700b
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA.es",DAZN Liga 720p alt 5
+http://192.168.68.110:6878/ace/getstream?id=6bdb9b7e3dd3a9a1e53ab962ac681db6219c54a8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA 2.es",DAZN Liga 2 1080p
 http://192.168.68.110:6878/ace/getstream?id=7117c657eed621c235f4f4d3f34bbd033fa6e277
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA 2.es",DAZN Liga 2 1080p alt 2
 http://192.168.68.110:6878/ace/getstream?id=e548a0a080afc9cfe8cda616bdc33d11d2ec3941
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA 2.es",DAZN Liga 2 1080p alt 3
+http://192.168.68.110:6878/ace/getstream?id=10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA 2.es",DAZN Liga 2 1080p alt 4
+http://192.168.68.110:6878/ace/getstream?id=3c0b1e7f1b099944b7ca748bf3effd1b26126fb1
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA 2.es",DAZN Liga 2 720p
 http://192.168.68.110:6878/ace/getstream?id=acc344ec3a5e06ced6294ec9b76642d6855d39fa
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA 2.es",DAZN Liga 2 720p alt 2
 http://192.168.68.110:6878/ace/getstream?id=3737fe5b65c8305793f5d0c5fdbd39a449e06f59
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA 2.es",DAZN Liga 2 720p alt 3
+http://192.168.68.110:6878/ace/getstream?id=ed8ddc50935a8455f87feacd05f77aa3ebc47841
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/DAZN_LaLiga_logo.svg/1280px-DAZN_LaLiga_logo.svg.png" group-title="Liga" tvg-id="DAZN LALIGA 2.es",DAZN Liga 2 720p alt 4
+http://192.168.68.110:6878/ace/getstream?id=b8c98547f69c38b81533fbe495398709500bd958
 
 # --- MOVISTAR PLUS+ ---
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 1080p
@@ -58,6 +74,16 @@ http://192.168.68.110:6878/ace/getstream?id=43c4c353da63ad806e2c26a4ec747965c2ee
 http://192.168.68.110:6878/ace/getstream?id=5e70d92b0bb5d520867937bd4fb5fb7a5248e938
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 1080p alt 10
 http://192.168.68.110:6878/ace/getstream?id=f7108cd50f7b0a7e673481be096b6b5b2360c6b4
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 1080p alt 11
+http://192.168.68.110:6878/ace/getstream?id=e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 1080p alt 12
+http://192.168.68.110:6878/ace/getstream?id=4d5be4a9ac0640abdaae6055e95733c7b21b799b
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 1080p alt 13
+http://192.168.68.110:6878/ace/getstream?id=d303159b5547a464ed870d881a37c90fac96d764
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 1080p alt 14
+http://192.168.68.110:6878/ace/getstream?id=bd49245aabf870196425d318f2df3a08ab1fee95
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 1080p alt 15
+http://192.168.68.110:6878/ace/getstream?id=f660e3a54a5430377416880af26cb820c806a030
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 720p
 http://192.168.68.110:6878/ace/getstream?id=aa018b37861b055a7b72a667208e13977831910e
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 720p alt 2
@@ -66,6 +92,14 @@ http://192.168.68.110:6878/ace/getstream?id=8022aea582b70f26965f9f4f1dc362d97e7a
 http://192.168.68.110:6878/ace/getstream?id=18b1359b07491a49bc5ade579d664e3449aa43f6
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 720p alt 4
 http://192.168.68.110:6878/ace/getstream?id=2fa11516a9bc385069a1ba4fe508ef5968ad4c0c
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 720p alt 5
+http://192.168.68.110:6878/ace/getstream?id=ad0e71b61c642f5586edaac5310f73243b28874e
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 720p alt 6
+http://192.168.68.110:6878/ace/getstream?id=2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 720p alt 7
+http://192.168.68.110:6878/ace/getstream?id=b91951d96a8365cb27a6820f40987a381d409497
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA.es",M. Liga 720p alt 8
+http://192.168.68.110:6878/ace/getstream?id=15852cecf1e0876f66d3c0de79781cf0739071f0
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/y8bezh1692969735.png" group-title="Liga" tvg-id="M+ LALIGA 2.es",M. Liga 2 1080p
 http://192.168.68.110:6878/ace/getstream?id=b8eb9c9868d487402569bba2d97a8af113d033fe
@@ -75,12 +109,18 @@ http://192.168.68.110:6878/ace/getstream?id=242980457bacfb9ac430557c7d7a21dbf492
 http://192.168.68.110:6878/ace/getstream?id=42c89fd560083de889fa3569f19a3cbd67abbf55
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/y8bezh1692969735.png" group-title="Liga" tvg-id="M+ LALIGA 2.es",M. Liga 2 1080p alt 4
 http://192.168.68.110:6878/ace/getstream?id=2e487067be226a8e299c16882fd95fdc49b963b8
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/y8bezh1692969735.png" group-title="Liga" tvg-id="M+ LALIGA 2.es",M. Liga 2 1080p alt 5
+http://192.168.68.110:6878/ace/getstream?id=7da44cc7d644f136be3fcc616110d42d82e60513
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/y8bezh1692969735.png" group-title="Liga" tvg-id="M+ LALIGA 2.es",M. Liga 2 1080p alt 6
+http://192.168.68.110:6878/ace/getstream?id=0450cfe843d17850f0f007935f622ab5e367dbf8
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/y8bezh1692969735.png" group-title="Liga" tvg-id="M+ LALIGA 2.es",M. Liga 2 720p
 http://192.168.68.110:6878/ace/getstream?id=091b1684e190443b8e7eb384f2949d721dbd4810
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/y8bezh1692969735.png" group-title="Liga" tvg-id="M+ LALIGA 2.es",M. Liga 2 720p alt 2
 http://192.168.68.110:6878/ace/getstream?id=f063f909e29602ae8ba8207ecb0880dcc520c8a7
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/y8bezh1692969735.png" group-title="Liga" tvg-id="M+ LALIGA 2.es",M. Liga 2 720p alt 3
 http://192.168.68.110:6878/ace/getstream?id=1e5d8d31adec1ec4483d549ed0d082a3bab91499
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/y8bezh1692969735.png" group-title="Liga" tvg-id="M+ LALIGA 2.es",M. Liga 2 720p alt 4
+http://192.168.68.110:6878/ace/getstream?id=59c6bad461b90cbb56591b75857e3a4f79a8a16a
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/dri1zn1764701454.png" group-title="Liga" tvg-id="M+ LALIGA 3.es",M. Liga 3 1080p
 http://192.168.68.110:6878/ace/getstream?id=d983a2a16f3ba9fb958864de08a7c759eaf7e033
@@ -92,6 +132,10 @@ http://192.168.68.110:6878/ace/getstream?id=469d921f4452a279b76dc4df1d3146dfba90
 http://192.168.68.110:6878/ace/getstream?id=6b953b17bc380f95252637b6259025e31029f8e1
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/dri1zn1764701454.png" group-title="Liga" tvg-id="M+ LALIGA 3.es",M. Liga 3 1080p alt 5
 http://192.168.68.110:6878/ace/getstream?id=1bd14fe1492e8d1db705c044f10393a926a754ff
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/dri1zn1764701454.png" group-title="Liga" tvg-id="M+ LALIGA 3.es",M. Liga 3 1080p alt 6
+http://192.168.68.110:6878/ace/getstream?id=43d5330ee399cbd02d2ec5ea1a89bee2f093158c
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/dri1zn1764701454.png" group-title="Liga" tvg-id="M+ LALIGA 3.es",M. Liga 3 1080p alt 7
+http://192.168.68.110:6878/ace/getstream?id=2a882697c1122e0b96e7d8751ead9c3633bee2da
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/dri1zn1764701454.png" group-title="Liga" tvg-id="M+ LALIGA 3.es",M. Liga 3 720p
 http://192.168.68.110:6878/ace/getstream?id=67bcfed7eb79f3212cd28c069e980504dc1fd0fc
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/dri1zn1764701454.png" group-title="Liga" tvg-id="M+ LALIGA 3.es",M. Liga 3 720p alt 2
@@ -107,6 +151,8 @@ http://192.168.68.110:6878/ace/getstream?id=28cecf481cc1158b53862d4b60cdebd33fcb
 http://192.168.68.110:6878/ace/getstream?id=22178d72e0f255dedd7e56f9474fea879289a6f1
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/swyxcc1764701305.png" group-title="Liga" tvg-id="M+ LALIGA 4.es",M. Liga 4 1080p alt 3
 http://192.168.68.110:6878/ace/getstream?id=27ab90018da1de108489b2bf9f8d32910de2d797
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/swyxcc1764701305.png" group-title="Liga" tvg-id="M+ LALIGA 4.es",M. Liga 4 1080p alt 4
+http://192.168.68.110:6878/ace/getstream?id=bcb1fd32937fd165753d203c01c36b53915f0a42
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/swyxcc1764701305.png" group-title="Liga" tvg-id="M+ LALIGA 4.es",M. Liga 4 720p
 http://192.168.68.110:6878/ace/getstream?id=03ca98771e5977e4e2336a446755b78bc758fd95
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/swyxcc1764701305.png" group-title="Liga" tvg-id="M+ LALIGA 4.es",M. Liga 4 720p alt 2
@@ -114,6 +160,12 @@ http://192.168.68.110:6878/ace/getstream?id=37545fd6ba19ad3886f10ce4dfd80c3cd352
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/23v0bw1692438187.png" group-title="Liga" tvg-id="M+ LALIGA BAR.es",M. Liga Bar 1080p
 http://192.168.68.110:6878/ace/getstream?id=52d05e0ed165b29dad70868cc5551c3b6e32a29d
+
+# --- SKY SPORTS ---
+#EXTINF:-1 tvg-logo="" group-title="Liga" tvg-id="SKY Sports LaLiga.es",SKY Sports LaLiga 1080p
+http://192.168.68.110:6878/ace/getstream?id=1fa594e33630eb69d67c4351704f74f91e4b5c3a
+#EXTINF:-1 tvg-logo="" group-title="Liga" tvg-id="SKY Sports LaLiga.es",SKY Sports LaLiga 720p
+http://192.168.68.110:6878/ace/getstream?id=3f3a445cb430731b4b2ed64f5b8836d9e1efab89
 
 # --- RFEF (FEDERACIÓN) ---
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Royal_Spanish_Football_Federation_logo.svg/960px-Royal_Spanish_Football_Federation_logo.svg.png" group-title="Liga" tvg-id="RFEF TV.es",RFEF TV 1080p
@@ -139,10 +191,16 @@ http://192.168.68.110:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c947033
 http://192.168.68.110:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION.es",HYPERMOTION 1080p alt 3
 http://192.168.68.110:6878/ace/getstream?id=2c047641e547886820d08db683278d2c9b863277
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION.es",HYPERMOTION 1080p alt 4
+http://192.168.68.110:6878/ace/getstream?id=143365f98dbe6c62d0be1e48403f2a31a060e725
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION.es",HYPERMOTION 1080p alt 5
+http://192.168.68.110:6878/ace/getstream?id=ca3f0edd17216f4c8056d2c07801fec7087ab551
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION.es",HYPERMOTION 720p
 http://192.168.68.110:6878/ace/getstream?id=3c867b7e274faf7250911ea50c829ee28df2d3af
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION.es",HYPERMOTION 720p alt 2
 http://192.168.68.110:6878/ace/getstream?id=14f04652e6c7eb01c47ac1621b75e0fee90fe7be
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION.es",HYPERMOTION 720p alt 3
+http://192.168.68.110:6878/ace/getstream?id=9562bd4ec2b56a496471f82b3cdf12e12d6edce2
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 2.es",HYPERMOTION 2 1080p
 http://192.168.68.110:6878/ace/getstream?id=dd6354679c6ac02e563a774ec9bfdc3d4a7ffcaa
@@ -152,8 +210,14 @@ http://192.168.68.110:6878/ace/getstream?id=8410fad3c6184184bf2f019a9eaeaa798fc4
 http://192.168.68.110:6878/ace/getstream?id=286bb372922a5a62858014b5d639dd77575f75d0
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 2.es",HYPERMOTION 2 1080p alt 4
 http://192.168.68.110:6878/ace/getstream?id=497712562a3f9458f10bd1a570435b687efc2c6a
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 2.es",HYPERMOTION 2 1080p alt 5
+http://192.168.68.110:6878/ace/getstream?id=96baa77925ec0d7b25b3514564c814310a66aa07
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 2.es",HYPERMOTION 2 1080p alt 6
+http://192.168.68.110:6878/ace/getstream?id=899a86bbb2e54ac430396ed75fad5aff3da39742
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 2.es",HYPERMOTION 2 720p
 http://192.168.68.110:6878/ace/getstream?id=a79a718ce80bb339a852238bdf536c2cfcc1e9ea
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 2.es",HYPERMOTION 2 720p alt 2
+http://192.168.68.110:6878/ace/getstream?id=4eebe422997f06d1b4cb4ef61577338a42947d42
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 3.es",HYPERMOTION 3 1080p
 http://192.168.68.110:6878/ace/getstream?id=ab4c5fa2ed40ef8badd883edb8c6b342e9488bea
@@ -161,6 +225,10 @@ http://192.168.68.110:6878/ace/getstream?id=ab4c5fa2ed40ef8badd883edb8c6b342e948
 http://192.168.68.110:6878/ace/getstream?id=2f16a6b197c10774a8b518f3c62dbe562c52d2d8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 3.es",HYPERMOTION 3 1080p alt 3
 http://192.168.68.110:6878/ace/getstream?id=d3d72582e2fd665658700cedb13ccec4572485dc
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 3.es",HYPERMOTION 3 1080p alt 4
+http://192.168.68.110:6878/ace/getstream?id=e5ff3481936ea15eee24519f801704e9b857eb2e
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/1280px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="LaLiga Hypermotion" tvg-id="LALIGA TV HYPERMOTION 3.es",HYPERMOTION 3 1080p alt 5
+http://192.168.68.110:6878/ace/getstream?id=8d9d1dd99f59547abcedf74ed78352e057bb2eaa
 
 ############################################################
 # UEFA CHAMPIONS LEAGUE
@@ -184,6 +252,8 @@ http://192.168.68.110:6878/ace/getstream?id=bf724ca04fefc226a51c1b6c4f6700fdf3b2
 http://192.168.68.110:6878/ace/getstream?id=0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg/3840px-Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg.png" group-title="Champions" tvg-id="M+ Liga de Campeones.es",CAMPEONES 1080p alt 9
 http://192.168.68.110:6878/ace/getstream?id=5c3503694678989bf60972a3aa4b2051feaacbeb
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg/3840px-Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg.png" group-title="Champions" tvg-id="M+ Liga de Campeones.es",CAMPEONES 1080p alt 10
+http://192.168.68.110:6878/ace/getstream?id=2a7d0034374857d07655624ead989f9854902023
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg/3840px-Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg.png" group-title="Champions" tvg-id="M+ Liga de Campeones.es",CAMPEONES 720p
 http://192.168.68.110:6878/ace/getstream?id=b18fa18a41e83367fe04e1117298a565de4dc86d
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg/3840px-Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg.png" group-title="Champions" tvg-id="M+ Liga de Campeones.es",CAMPEONES 720p alt 2
@@ -218,6 +288,8 @@ http://192.168.68.110:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b17
 http://192.168.68.110:6878/ace/getstream?id=d708a83bda096c0a0fa24b00f9912d41dbb6fe9f
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/iqnje61766488078.png" group-title="Champions" tvg-id="M+ Liga de Campeones 3.es",CAMPEONES 3 1080p alt 5
 http://192.168.68.110:6878/ace/getstream?id=d3fb8576889bd7740279d4df2b25ad07a6a40d73
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/iqnje61766488078.png" group-title="Champions" tvg-id="M+ Liga de Campeones 3.es",CAMPEONES 3 1080p alt 6
+http://192.168.68.110:6878/ace/getstream?id=277b53b65892fc2225e3069a4f85263ec733c311
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/iqnje61766488078.png" group-title="Champions" tvg-id="M+ Liga de Campeones 3.es",CAMPEONES 3 720p
 http://192.168.68.110:6878/ace/getstream?id=f223638b48e4455db4e5ff41799101a9eec8f81b
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/iqnje61766488078.png" group-title="Champions" tvg-id="M+ Liga de Campeones 3.es",CAMPEONES 3 720p alt 2
@@ -252,6 +324,8 @@ http://192.168.68.110:6878/ace/getstream?id=7461a2312849421e9a34e87a54a311830e68
 http://192.168.68.110:6878/ace/getstream?id=a9c74cf2e0c00730c693e9b528cda85b934cad8c
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/mu3u8x1765200004.png" group-title="Champions" tvg-id="M+ Liga de Campeones 5.es",CAMPEONES 5 1080p alt 4
 http://192.168.68.110:6878/ace/getstream?id=7edc2edb3978e08f7c3f0c838b5aaa0bdb7e4ca2
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/mu3u8x1765200004.png" group-title="Champions" tvg-id="M+ Liga de Campeones 5.es",CAMPEONES 5 1080p alt 5
+http://192.168.68.110:6878/ace/getstream?id=e530b9e2c3de37b10afe840f7eb5ef98843a35ee
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/efl5he1765200230.png" group-title="Champions" tvg-id="M+ Liga de Campeones 6.es",CAMPEONES 6 1080p
 http://192.168.68.110:6878/ace/getstream?id=cea8501187153d52ee68965c6693d48253d838b3
@@ -269,6 +343,8 @@ http://192.168.68.110:6878/ace/getstream?id=97c8615fee99473a37d72f72d40d9837a53a
 http://192.168.68.110:6878/ace/getstream?id=4ba509ccd971a5d61e97be1b3be390d8da1cb83c
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/efl5he1765200230.png" group-title="Champions" tvg-id="M+ Liga de Campeones 6.es",CAMPEONES 6 720p
 http://192.168.68.110:6878/ace/getstream?id=ee5cb63f1fb7039a8cb05e6671740c4a4ee459f7
+#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/efl5he1765200230.png" group-title="Champions" tvg-id="M+ Liga de Campeones 6.es",CAMPEONES 6 720p alt 2
+http://192.168.68.110:6878/ace/getstream?id=9dee7f035f2bda6ed9813d04dce4ea783ba00ecf
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yalerooo/tools/main/logos/campeones-7-unused.png" group-title="Champions" tvg-id="M+ Liga de Campeones 7.es",CAMPEONES 7 1080p
 http://192.168.68.110:6878/ace/getstream?id=b3b2def89008bdddb1cf0f22e131a76ce9db8660
@@ -283,9 +359,13 @@ http://192.168.68.110:6878/ace/getstream?id=47c7b8f66f3c9fbc4d630ad0983ed7173116
 http://192.168.68.110:6878/ace/getstream?id=61bea9de9a186c2a9bf35c5ab18c323dfc30c10a
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yalerooo/tools/main/logos/campeones-8-unused.png" group-title="Champions" tvg-id="M+ Liga de Campeones 8.es",CAMPEONES 8 1080p alt 2
 http://192.168.68.110:6878/ace/getstream?id=0b14804b2a30443014b6ae7aabc8b0d634d80017
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yalerooo/tools/main/logos/campeones-8-unused.png" group-title="Champions" tvg-id="M+ Liga de Campeones 8.es",CAMPEONES 8 1080p alt 3
+http://192.168.68.110:6878/ace/getstream?id=94ff6b6845715a426c2965d508b5a13547cb839f
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yalerooo/tools/main/logos/campeones-9-unused.png" group-title="Champions" tvg-id="M+ Liga de Campeones 9.es",CAMPEONES 9 1080p
 http://192.168.68.110:6878/ace/getstream?id=06c4aa7c4b864d9a4523bd2499b2c591a163734f
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yalerooo/tools/main/logos/campeones-9-unused.png" group-title="Champions" tvg-id="M+ Liga de Campeones 9.es",CAMPEONES 9 1080p alt 2
+http://192.168.68.110:6878/ace/getstream?id=f482f989cf68bd15e134b36cf34a0be5dd3b848c
 
 ############################################################
 # BALONCESTO
@@ -373,6 +453,10 @@ http://192.168.68.110:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10
 http://192.168.68.110:6878/ace/getstream?id=00ed130ae83bfe4db7825b6568269168b2696786
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 1.es",Dazn 1 1080p alt 4
 http://192.168.68.110:6878/ace/getstream?id=8984eba370167ec1dbaf7e1a3625f7390a1fa5de
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 1.es",Dazn 1 1080p alt 5
+http://192.168.68.110:6878/ace/getstream?id=a2a16e1c30c4e84ae4e32b301f2b0520d27f3c2a
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 1.es",Dazn 1 1080p alt 6
+http://192.168.68.110:6878/ace/getstream?id=0fb3eb39901a7546e2595309032957a05b5cc8dd
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 1.es",Dazn 1 720p
 http://192.168.68.110:6878/ace/getstream?id=4cfa51e43e508481585c363e804bee25516d6c70
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 1.es",Dazn 1 720p alt 2
@@ -381,6 +465,10 @@ http://192.168.68.110:6878/ace/getstream?id=c10a32fbd87df5ca5f4d9409156797eab96c
 http://192.168.68.110:6878/ace/getstream?id=ae3df9af80673891226817f0f8839542745b06e8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 1.es",Dazn 1 720p alt 4
 http://192.168.68.110:6878/ace/getstream?id=6a8dcbc3a3b9e81fa365cd754e51ea72f9c2c4d3
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 1.es",Dazn 1 720p alt 5
+http://192.168.68.110:6878/ace/getstream?id=c0937096c6fed5b4b85bc25d1f1349b1c82295ed
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 1.es",Dazn 1 720p alt 6
+http://192.168.68.110:6878/ace/getstream?id=ad1da06c1179a782387f49f48a1b8e30e51adc9a
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 2.es",Dazn 2 1080p
 http://192.168.68.110:6878/ace/getstream?id=7f263fac3277f731396fbe35d131958bd95d0bbd
@@ -392,8 +480,14 @@ http://192.168.68.110:6878/ace/getstream?id=b0eabe0fdd02fdd165896236765a9b753a2f
 http://192.168.68.110:6878/ace/getstream?id=4c39f7ca19dd7300ec8b2d8594897a672064c421
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 2.es",Dazn 2 1080p alt 5
 http://192.168.68.110:6878/ace/getstream?id=716a1ac0a0145f58fcf956f4f0f498cda3508a7b
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 2.es",Dazn 2 1080p alt 6
+http://192.168.68.110:6878/ace/getstream?id=9a7b56dbb2552601c57db8c7c5e31fd10a399275
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 2.es",Dazn 2 1080p alt 7
+http://192.168.68.110:6878/ace/getstream?id=ff6cfe1350357c34c9356747b9adc692cac5d765
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 2.es",Dazn 2 720p
 http://192.168.68.110:6878/ace/getstream?id=4d4cfd9d2cc76db9630f78b6c73c630c7d49e55c
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 2.es",Dazn 2 720p alt 2
+http://192.168.68.110:6878/ace/getstream?id=3752f5baac239825d4a226e18da165ce4b6ee48b
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 3.es",Dazn 3 1080p
 http://192.168.68.110:6878/ace/getstream?id=152223e19a6909d4877de2fc1566285e65fe7410
@@ -403,6 +497,8 @@ http://192.168.68.110:6878/ace/getstream?id=63633adafa955d7d720e0f2753b4b5918505
 http://192.168.68.110:6878/ace/getstream?id=d1d9ec2361a6ac8edc0b2841866383768cc28df9
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 3.es",Dazn 3 1080p alt 4
 http://192.168.68.110:6878/ace/getstream?id=1a8dec8296b7811b96d8890ab58d50999544d873
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 3.es",Dazn 3 1080p alt 5
+http://192.168.68.110:6878/ace/getstream?id=f4958817a6183f04b9471b646fe341cb20a75653
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 4.es",Dazn 4 1080p
 http://192.168.68.110:6878/ace/getstream?id=7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
@@ -410,6 +506,8 @@ http://192.168.68.110:6878/ace/getstream?id=7e90956539f4e1318a63f3960e4f75c7c7c5
 http://192.168.68.110:6878/ace/getstream?id=d11a900cf7ea938dbb3e1fb544b14381e51ac5bc
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 4.es",Dazn 4 1080p alt 3
 http://192.168.68.110:6878/ace/getstream?id=3c227be414f842fa42b2df6b1f604a9afe43bcf5
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/DAZN_Logo_Master.svg" group-title="DAZN" tvg-id="DAZN 4.es",Dazn 4 1080p alt 4
+http://192.168.68.110:6878/ace/getstream?id=a980db50775dde211934cb7420465305bb7d9998
 
 # --- FORMULA 1 ---
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 1080p
@@ -422,12 +520,24 @@ http://192.168.68.110:6878/ace/getstream?id=45ac4740366a2cfec8dc2246488c93008b60
 http://192.168.68.110:6878/ace/getstream?id=7b0a0b63c51a3a038db9a4623edd1d4ece86107a
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 1080p alt 5
 http://192.168.68.110:6878/ace/getstream?id=17e9380a12173c2185f1ecf8ec419917c2b311d4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 1080p alt 6
+http://192.168.68.110:6878/ace/getstream?id=34c9911d444359cb399bef96e3eadc7224bcb9c8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 1080p alt 7
+http://192.168.68.110:6878/ace/getstream?id=a7cd1708631b7a3f8ed689a27cd460a93aaa34da
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 1080p alt 8
+http://192.168.68.110:6878/ace/getstream?id=d5ed3a3b48d04ce41e444e0ff4a7979afb14997a
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 720p
 http://192.168.68.110:6878/ace/getstream?id=7734a9281a834f22870a1ab797a9a3df49fb3cb4
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 720p alt 2
 http://192.168.68.110:6878/ace/getstream?id=0f03f14e6ededc02cc0dca88475b7c3f186014d9
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 720p alt 3
 http://192.168.68.110:6878/ace/getstream?id=a41c0654c3f7b5f7bdf3f397499ac08c4cbbcdff
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 720p alt 4
+http://192.168.68.110:6878/ace/getstream?id=b4887efefe2ec4453d661ace41cc33e2cfc3a6a9
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 720p alt 5
+http://192.168.68.110:6878/ace/getstream?id=a0a33baea562c181d5584ec52469da1c00182fd9
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="DAZN" tvg-id="DAZN F1.es",DAZN F1 720p alt 6
+http://192.168.68.110:6878/ace/getstream?id=211724be0a48336daa96a337ab717bfc79bb20be
 
 # --- MOTOGP ---
 #EXTINF:-1 tvg-logo="https://www.motociclismo.es/uploads/s1/13/79/68/14/motogp-logo-white.jpeg" group-title="DAZN" tvg-id="DAZN MotoGP.es",Dazn MotoGP 1080p
@@ -444,6 +554,16 @@ http://192.168.68.110:6878/ace/getstream?id=fdacfdae67638ff641f7a798612734a9aac6
 http://192.168.68.110:6878/ace/getstream?id=07f8e78a1a3caf3b0af7f53bf421f974483c0db5
 #EXTINF:-1 tvg-logo="https://www.motociclismo.es/uploads/s1/13/79/68/14/motogp-logo-white.jpeg" group-title="DAZN" tvg-id="DAZN MotoGP.es",Dazn MotoGP 1080p alt 7
 http://192.168.68.110:6878/ace/getstream?id=dd2c5fb5dce25c267d5aee033a69860cb23f87bf
+#EXTINF:-1 tvg-logo="https://www.motociclismo.es/uploads/s1/13/79/68/14/motogp-logo-white.jpeg" group-title="DAZN" tvg-id="DAZN MotoGP.es",Dazn MotoGP 1080p alt 8
+http://192.168.68.110:6878/ace/getstream?id=13c5c82ce8c21e4a89621ded5221ab23329ec825
+#EXTINF:-1 tvg-logo="https://www.motociclismo.es/uploads/s1/13/79/68/14/motogp-logo-white.jpeg" group-title="DAZN" tvg-id="DAZN MotoGP.es",Dazn MotoGP 1080p alt 9
+http://192.168.68.110:6878/ace/getstream?id=a7765a1772ffc1a265ea1ed1e57cc8d83283e3dd
+#EXTINF:-1 tvg-logo="https://www.motociclismo.es/uploads/s1/13/79/68/14/motogp-logo-white.jpeg" group-title="DAZN" tvg-id="DAZN MotoGP.es",Dazn MotoGP 1080p alt 10
+http://192.168.68.110:6878/ace/getstream?id=c6674ba8d376baed3cf462e0f41bfadd7b9d8a65
+#EXTINF:-1 tvg-logo="https://www.motociclismo.es/uploads/s1/13/79/68/14/motogp-logo-white.jpeg" group-title="DAZN" tvg-id="DAZN MotoGP.es",Dazn MotoGP 1080p alt 11
+http://192.168.68.110:6878/ace/getstream?id=374709bd2efebf7e3b7df0dd0d1ad3b27fd33725
+#EXTINF:-1 tvg-logo="https://www.motociclismo.es/uploads/s1/13/79/68/14/motogp-logo-white.jpeg" group-title="DAZN" tvg-id="DAZN MotoGP.es",Dazn MotoGP 720p
+http://192.168.68.110:6878/ace/getstream?id=917217ed9dbc5c278cc6f495d857ffdbdeddc72a
 
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/hXinMW0gpJZ21tefgfVij_aZ3V1g3zS2-Dw5HN2zOXkFZiYrWSHhcEDp9xIKN93eVAgH550-Og=s900-c-k-c0x00ffffff-no-rj" group-title="DAZN" tvg-id="Sky Sport MotoGP",Sky Sport MotoGP 1080p
 http://192.168.68.110:6878/ace/getstream?id=6e8a66edd12e7a36d3fd4800b73434f8017af907
@@ -689,10 +809,14 @@ http://192.168.68.110:6878/ace/getstream?id=d52cb6f65672db0c53cfb8dee5fd56e3a0d2
 http://192.168.68.110:6878/ace/getstream?id=1efe5a9987f24e5202fe8a0c791265f04f6d7149
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/X2Y3Zu_OCCzfHTXFXYnY6DMbYvnInOEyVpyNKuhNojeXGrvmvi7jnX4Cj0N_lzB0MH8psLga2p7bN8he4GrwlQ" group-title="General" tvg-id="Movistar Plus.es",Movistar Plus+ 1080p alt 5
 http://192.168.68.110:6878/ace/getstream?id=c1ed5554ab4df934bd1205fe11d239465355f001
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/X2Y3Zu_OCCzfHTXFXYnY6DMbYvnInOEyVpyNKuhNojeXGrvmvi7jnX4Cj0N_lzB0MH8psLga2p7bN8he4GrwlQ" group-title="General" tvg-id="Movistar Plus.es",Movistar Plus+ 1080p alt 6
+http://192.168.68.110:6878/ace/getstream?id=6dd276db7f56f52974f267d6c6843183bedc142f
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/X2Y3Zu_OCCzfHTXFXYnY6DMbYvnInOEyVpyNKuhNojeXGrvmvi7jnX4Cj0N_lzB0MH8psLga2p7bN8he4GrwlQ" group-title="General" tvg-id="Movistar Plus.es",Movistar Plus+ 720p
 http://192.168.68.110:6878/ace/getstream?id=930ac4d95033723726d8a5223743c5cf2c46c73d
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/X2Y3Zu_OCCzfHTXFXYnY6DMbYvnInOEyVpyNKuhNojeXGrvmvi7jnX4Cj0N_lzB0MH8psLga2p7bN8he4GrwlQ" group-title="General" tvg-id="Movistar Plus.es",Movistar Plus+ 720p alt 2
 http://192.168.68.110:6878/ace/getstream?id=c92f31eb6ccb31d4b2a1097c8ccfbebb21db2011
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/X2Y3Zu_OCCzfHTXFXYnY6DMbYvnInOEyVpyNKuhNojeXGrvmvi7jnX4Cj0N_lzB0MH8psLga2p7bN8he4GrwlQ" group-title="General" tvg-id="Movistar Plus.es",Movistar Plus+ 720p alt 3
+http://192.168.68.110:6878/ace/getstream?id=e014ef98625b8ff64d8b9e1b6d306a36b9280627
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Logo_La_1.svg" group-title="General" tvg-id="LA 1.es",LA1 1080p
 http://192.168.68.110:6878/ace/getstream?id=be19cf03574b4b4fdc9a16cb5af01355097ec19c
